@@ -1,5 +1,5 @@
 ## Wiki | Trabalho Prático 2 ⇨ [Ambientes de Desenvolvimento Colaborativo] ®
-───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
 
 >O desenvolvimento da nossa wiki tem o objetivo de apresentar, desenvolver e aplicar todas as funcionalidades para a aplicação da **Oficina de Viaturas.**
 
